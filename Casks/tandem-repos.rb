@@ -1,8 +1,8 @@
 # Not "tandem": homebrew-cask's tandem is an unrelated app, and an unqualified
 # `brew install --cask tandem` resolves to it.
 cask "tandem-repos" do
-  version "0.40.2"
-  sha256 "a88213ef221f8ac601b34ee574c62754701ada0736931c954b5d2f5957f9639d"
+  version "0.41.0"
+  sha256 "8e8d5b7e95bf3747f89cafb1d2b827cbbb1a599ef4d1db85697b92d9fb9b9c94"
 
   url "https://github.com/Jonezzyboy/tandem/releases/download/v#{version}/Tandem_v#{version}_macos_universal.zip"
   name "Tandem"
